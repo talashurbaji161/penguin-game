@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dejvudjwfpvui"]
+
+[ext_resource type="Texture2D" uid="uid://fixam3uwt2br" path="res://Winter Assest Pack/House-2.png" id="1_luqgl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r6hke"]
+size = Vector2(27.95403, 30.160927)
+
+[node name="checkpoint" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1.0000019, 3.000001)
+scale = Vector2(2.71875, 2.71875)
+texture = ExtResource("1_luqgl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2.0000024, 4.0000086)
+scale = Vector2(2.7187488, 2.7187488)
+shape = SubResource("RectangleShape2D_r6hke")
